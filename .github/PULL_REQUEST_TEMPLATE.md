@@ -18,5 +18,5 @@ CI成功やこの書式への記入を承認の代わりにしない。秘密情
 
 ## 正本への書き戻し
 
-- [現在地の正本](https://github.com/kota-kagarist/tech-adventure/blob/main/README.md): 今回変わった現在地、未完了、次の一手を戻した箇所、または変更不要の理由
+- 現在地の正本（運営者のMacの保管庫 `~/Kota_BRAIN/projects/tech-adventure/状態.md`）: 今回変わった現在地、未完了、次の一手を戻した箇所、または変更不要の理由
 - 現役化・停止・統合が関係する場合だけ、中央の加入手順とPortfolio / ROUTER / 必要な保存先を確認する
