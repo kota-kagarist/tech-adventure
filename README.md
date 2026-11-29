@@ -112,7 +112,7 @@ MIT
 - 現在地・未完了・次の一手: 運営者のMacにある非公開の保管庫 `~/Kota_BRAIN/projects/tech-adventure/状態.md`
 - Claude向けの入口: [CLAUDE.md](CLAUDE.md)
 
-現在地は上記の既存正本だけで更新する。テンプレートと同じファイル名に合わせるために、別のPROJECT.mdやTODO台帳を増やさない。
+現在地は保管庫の `状態.md` だけで更新する。別のPROJECT.mdやTODO台帳を増やさない。
 
 ## 事業の検証と継続判断
 
